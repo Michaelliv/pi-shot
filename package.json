@@ -1,0 +1,44 @@
+{
+  "name": "@miclivs/pi-shot",
+  "version": "0.1.0",
+  "description": "Beautiful pi session screenshots. Render any pi session as a PNG.",
+  "type": "module",
+  "bin": {
+    "pi-shot": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "tsc"
+  },
+  "keywords": [
+    "pi",
+    "screenshot",
+    "session",
+    "transcript",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Michaelliv/pi-shot"
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@xterm/addon-serialize": "^0.14.0",
+    "@xterm/headless": "^6.0.0",
+    "node-pty": "^1.2.0-beta.12",
+    "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
