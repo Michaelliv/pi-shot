@@ -6,16 +6,15 @@
   "bin": {
     "pi-shot": "./dist/cli.js"
   },
-  "main": "./dist/index.js",
   "files": [
     "dist",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && chmod +x dist/cli.js",
     "dev": "tsx src/cli.ts",
-    "prepublishOnly": "tsc"
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "pi",
@@ -30,8 +29,7 @@
     "url": "https://github.com/Michaelliv/pi-shot"
   },
   "dependencies": {
-    "@mariozechner/pi-coding-agent": "*",
-    "@xterm/addon-serialize": "^0.14.0",
+    "@mariozechner/pi-coding-agent": "^0.65.0",
     "@xterm/headless": "^6.0.0",
     "node-pty": "^1.2.0-beta.12",
     "playwright": "^1.59.1"
