@@ -1,6 +1,6 @@
 {
   "name": "@miclivs/pi-shot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Beautiful pi session screenshots. Render any pi session as a PNG.",
   "type": "module",
   "bin": {
